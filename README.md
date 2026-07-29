@@ -1,15 +1,11 @@
-# My First Engineering Repository
+# Git Workflow Challenge
 
-##Name: Essi Roberto
+This project demonstrates a basic Git workflow.
 
-Why I Want To Learn Software Engineering:
-Write your reason here: To build a digital product for everyone!
+## Features
 
-Device:
-Write the device you are using: EliteBook HP
+- Git branches
+- Git commits
+- Git merge
 
-Tools Installed:
-- VS Code
-- Git
-- GitHub
-# secondproject
+Author: Essi Roberto
